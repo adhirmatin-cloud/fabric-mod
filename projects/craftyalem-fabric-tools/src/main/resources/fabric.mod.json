@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "craftyalem_fabric_tools",
+  "version": "${version}",
+  "name": "CraftyAleem Fabric Tools",
+  "description": "A small Fabric learning mod demonstrating custom item registration and creative inventory integration.",
+  "authors": ["CraftyAleem"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.craftyalem.fabrictools.CraftyAleemFabricTools"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
